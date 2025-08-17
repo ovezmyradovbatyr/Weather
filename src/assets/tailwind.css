@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css');
+@import 'tailwindcss';
+
+@theme {
+  --color-weather-primary: #00668a;
+  --color-weather-secondary: #004e71;
+  --font-roboto: 'Roboto', sans-serif;
+}
+@layer utilities {
+  .container {
+    padding: 2rem;
+    margin-inline: auto;
+  }
+}
